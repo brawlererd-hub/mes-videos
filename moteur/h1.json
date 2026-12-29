@@ -1,0 +1,11 @@
+{"theme":"neon","titre":"L'ASCENSEUR","options":["LE COULOIR\nDORÉ","LE DRAGON\nQUI DORT","LA PORTE\nROUGE"],
+ "lignes":[
+ ["s1","Tu entres dans un ascenseur, au rez-de-chaussée.",1.05,"Tu entres dans un ascenseur, au rez-de-chaussée."],
+ ["s2","Tu appuies sur le un. Mais l'ascenseur monte, monte, monte, et ne s'arrête jamais !",1.05,"Tu appuies sur le 1. Mais l'ascenseur monte, monte, monte, et ne s'arrête jamais !"],
+ ["s3","Soudain, l'écran affiche : moins un. Et la porte s'ouvre.",1.05,"Soudain, l'écran affiche : -1. Et la porte s'ouvre..."],
+ ["choix","Devant toi, trois chemins !",1.05,"Devant toi, trois chemins !"],
+ ["o1","Numéro un : le couloir doré.",1.05,"1 : le couloir doré"],
+ ["o2","Numéro deux : le dragon qui dort.",1.05,"2 : le dragon qui dort"],
+ ["o3","Numéro trois : la porte rouge.",1.05,"3 : la porte rouge"],
+ ["vote","Écris ton numéro en commentaire !",1.08,"Écris ton numéro en commentaire !"],
+ ["suite","Abonne-toi pour connaître la suite !",1.08,"Abonne-toi pour connaître la suite !"]]}
